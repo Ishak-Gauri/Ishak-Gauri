@@ -7,13 +7,11 @@
 
 - 🔭 I’m currently working on **MERN Stack and Flutter**
 
-- 🌱 I’m currently learning **node js,MongoDB,Flutter,Deep Learning**
+- 🌱 I’m currently learning **node js,MongoDB**
 
-- 👯 I’m looking to collaborate on **Flutter apps**
+- 👯 I’m looking to collaborate on **Mern Stack projects**
 
-- 🤝 I’m looking for help with **Flutter and Deep learning**
-
-- 💬 Ask me about **Machine Learning ,Deep Learning,Flutter**
+- 🤝 I’m looking for help with **System design patterns**
 
 - 📫 How to reach me **gauriishak29@gmail.com**
 
